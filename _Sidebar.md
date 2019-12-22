@@ -5,7 +5,6 @@
 [[Publications List]]
 
 ### News
-[[News]]
 
 [[2019]]
 
