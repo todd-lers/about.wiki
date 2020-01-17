@@ -12,3 +12,4 @@ A. Guardia, J. Baiget, M. Cacho, A. Pérez, M. Ortega-Guerra, W. Nxumalo, S. D. 
 
 1. Experimentally Validated Pharmacoinformatics Approach to Predict hERG Inhibition Potential of New Chemical Entities, S. Munawar, M. J Windley, E. G. Tse, M. H. Todd, A. Hill, J. Vandenberg and I. Jabeen, _Frontiers Pharmacol._ **2018**, 9:1035. [Paper](https://doi.org/10.3389/fphar.2018.01035)
 
+1. Addressing the Most Neglected Diseases through an Open Research Model: the Discovery of Fenarimols as Novel Drug Candidates for Eumycetoma, W. Lim, Y. Melse, M. Konings, H. P. Duong, K. Eadie, B. Laleu, B. Perry, M. H. Todd, J.-R. Ioset, W. W. J. van de Sande, _PLoS NTD_ **2018**, 12(4): e0006437. [Paper](https://doi.org/10.1371/journal.pntd.0006437) [Preprint](https://www.biorxiv.org/content/early/2018/02/02/258905)
