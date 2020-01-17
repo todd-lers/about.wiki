@@ -7,3 +7,9 @@
 
 1. The Past, Present and Future of Anti-malarial Medicines, E. G. Tse, M. Korsik and M. H. Todd, _Malaria J._ **2019**, 18:93. [Paper](https://malariajournal.biomedcentral.com/articles/10.1186/s12936-019-2724-z) (DOI: 10.1186/s12936-019-2724-z) [Living Review Version](https://github.com/OpenSourceMalaria/pipeline_living_review).
 
+# 2018
+
+1. Easy-to-Synthesize Spirocyclic Compounds Possess Remarkable _In Vivo_ Activity Against _Mycobacterium Tuberculosis_,
+A. Guardia, J. Baiget, M. Cacho, A. Pérez, M. Ortega-Guerra, W. Nxumalo, S. D. Khanye, J. Rullas, F. Ortega, E. Jimenez, E. Pérez-Herrán, M. T. Fraile-Gabaldón, J. Esquivias, R. Fernández, E. Porras-De Francisco, L. Encinas, M. Alonso, I. Giordano, C. Rivero, J. Miguel-Siles, J. G. Osende, K. A. Badiola, P. J. Rutledge, M. H. Todd, M. Remuiñán and C. Alemparte, _J. Med. Chem._ **2018**, _61_, 11327–11340. [Paper](https://pubs.acs.org/doi/10.1021/acs.jmedchem.8b01533)
+
+
