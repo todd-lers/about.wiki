@@ -1,4 +1,5 @@
-[ORCID ID 0000-0001-7096-4751](https://orcid.org/0000-0001-7096-4751), [Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=a8lzGHEAAAAJ)
+[ORCID ID 0000-0001-7096-4751](https://orcid.org/0000-0001-7096-4751)  
+[Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=a8lzGHEAAAAJ)
 
 # 2019
 
