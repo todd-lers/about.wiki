@@ -10,4 +10,5 @@
 1. Easy-to-Synthesize Spirocyclic Compounds Possess Remarkable _In Vivo_ Activity Against _Mycobacterium Tuberculosis_,
 A. Guardia, J. Baiget, M. Cacho, A. Pérez, M. Ortega-Guerra, W. Nxumalo, S. D. Khanye, J. Rullas, F. Ortega, E. Jimenez, E. Pérez-Herrán, M. T. Fraile-Gabaldón, J. Esquivias, R. Fernández, E. Porras-De Francisco, L. Encinas, M. Alonso, I. Giordano, C. Rivero, J. Miguel-Siles, J. G. Osende, K. A. Badiola, P. J. Rutledge, M. H. Todd, M. Remuiñán and C. Alemparte, _J. Med. Chem._ **2018**, _61_, 11327–11340. [Paper](https://pubs.acs.org/doi/10.1021/acs.jmedchem.8b01533)
 
-1. Experimentally Validated Pharmacoinformatics Approach to Predict hERG Inhibition Potential of New Chemical Entities, S. Munawar, M. J Windley, E. G. Tse, M. H. Todd, A. Hill, J. Vandenberg and I. Jabeen, _Frontiers Pharmacol._ **2018**, in press. [Paper](https://doi.org/10.3389/fphar.2018.01035)
+1. Experimentally Validated Pharmacoinformatics Approach to Predict hERG Inhibition Potential of New Chemical Entities, S. Munawar, M. J Windley, E. G. Tse, M. H. Todd, A. Hill, J. Vandenberg and I. Jabeen, _Frontiers Pharmacol._ **2018**, 9:1035. [Paper](https://doi.org/10.3389/fphar.2018.01035)
+
