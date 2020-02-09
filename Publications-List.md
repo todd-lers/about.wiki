@@ -1,6 +1,10 @@
 [ORCID ID 0000-0001-7096-4751](https://orcid.org/0000-0001-7096-4751)  
 [Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=a8lzGHEAAAAJ)
 
+# 2020
+
+1. Metal Complexes as a Promising Source for New Antibiotics, A. Frei, J. Zuegg, A. G. Elliott, M. Baker, S. Braese, C. Brown, F. Chen, C. Dowson, G. Dujardin, N. Jung, A. P. King, A. M. Mansour, M. Massi, J. Moat, H. A. Mohamed, A. K. Renfrew, P. J. Rutledge, P. J. Sadler, M. H. Todd, C. E. Willans, J. J. Wilson, M. A. Cooper and M. A. T.  Blaskovich, _Chem. Sci._ **2020**, _in press_.
+
 # 2019
 
 1. Six Laws of Open Source Drug Discovery, M. H. Todd, _ChemMedChem_ **2019**, _14_, 1804–1809 (DOI: [10.1002/cmdc.201900565](https://onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565)) (Invited Guest Editorial).
