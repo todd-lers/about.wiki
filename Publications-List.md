@@ -3,7 +3,7 @@
 
 # 2020
 
-1. Metal Complexes as a Promising Source for New Antibiotics, A. Frei, J. Zuegg, A. G. Elliott, M. Baker, S. Braese, C. Brown, F. Chen, C. Dowson, G. Dujardin, N. Jung, A. P. King, A. M. Mansour, M. Massi, J. Moat, H. A. Mohamed, A. K. Renfrew, P. J. Rutledge, P. J. Sadler, M. H. Todd, C. E. Willans, J. J. Wilson, M. A. Cooper and M. A. T.  Blaskovich, _Chem. Sci._ **2020**, _in press_.
+1. Metal Complexes as a Promising Source for New Antibiotics, A. Frei, J. Zuegg, A. G. Elliott, M. Baker, S. Braese, C. Brown, F. Chen, C. Dowson, G. Dujardin, N. Jung, A. P. King, A. M. Mansour, M. Massi, J. Moat, H. A. Mohamed, A. K. Renfrew, P. J. Rutledge, P. J. Sadler, M. H. Todd, C. E. Willans, J. J. Wilson, M. A. Cooper and M. A. T.  Blaskovich, _Chem. Sci._ **2020**, _in press_. [DOI: 10.1039/C9SC06460E](https://doi.org/10.1039/C9SC06460E)
 
 # 2019
 
