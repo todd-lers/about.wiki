@@ -49,6 +49,8 @@ The focus is the discovery and development of new antibiotics, specifically inhi
 
 The focus is the discovery and development of new antibiotics, specifically the optimisation of a series of molecules discovered at the University of North Carolina Chapel Hill.
 
+![](https://github.com/todd-lers/about/blob/master/OSA%20Series%202%20Summary.png)
+
 ### Licences
 
 There is no adequate licence to cover entire open source drug discovery projects. Open Source Malaria and others use the CC-BY licence. [Data should abide by the FAIR principles](https://www.nature.com/articles/d41586-019-01720-7). [Linking those who generate data with the downstream use of that data](https://www.nature.com/articles/d41586-019-01715-4) (for credit) might be desirable.
