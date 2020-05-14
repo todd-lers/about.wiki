@@ -15,8 +15,25 @@ Mat founded the **Open Source Malaria (OSM) Consortium** ([Github](https://githu
 (A brief note on the Pied Piper role. Open source projects benefit from a coordinator, to guide, assimilate, reach out. This is often referred to as a [Pied Piper](https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin) role, but a _much_ better analogy is the [James Murray](https://en.wikipedia.org/wiki/James_Murray_(lexicographer)) role.)
 
 ## Open Source Tuberculosis
-Mat founded the [Open Source Tuberculosis (OSTB) Consortium ](https://github.com/OpenSourceTB/OSTB_General_Start_Here). 
+Mat founded the [Open Source Tuberculosis (OSTB) Consortium ](https://github.com/OpenSourceTB/OSTB_General_Start_Here) and there are currently three compound series. 
+
 ![](https://github.com/todd-lers/about/blob/master/OSTB%20Summary.png)
+
+**[OSTB Series 1](https://github.com/OpenSourceTB/OSTB_Series_1/wiki/What-is-OSTB-Series-1%3F)** - _The spiro series_
+
+Many of the compounds in this series displayed high potency vs _M.tb_ but a significant risk of hERG inhibition and a lower-than-desired _in vivo_ tolerability combined lead us to park the series. The series was publish in [J. Med. Chem.](https://pubs.acs.org/doi/10.1021/acs.jmedchem.8b01533) in 2018 and all the [data](https://github.com/OpenSourceTB/OSTB_Series_1/wiki/Sources-of-Data) is available for anyone to pursue. 
+
+
+**[OSTB Series 2](https://openwetware.org/wiki/OpenSourceTB:OSTB_Series_2)** - _Imidazopyridines_
+
+**OSTBS27** was identified by GSK in a high throughput screen. **OSTBS27** is active against both replicating _M.tb_ (MIC vs. H37Rv = 10 μM) and non-replicating TB (>50% inhibition in 10 experiments out of 13) with mean PXC50 of 5.2 μM. The project is currently available for anyone to pursue. 
+
+**[OSTB Series 3](https://github.com/OpenSourceTB/OSTB_Series_3/wiki)** - _Small molecule inhibitors of non-replicating M.tb_ 
+
+**OSTBS83** was identified by GSK and Cornell University in [2015](https://pubs.acs.org/doi/10.1021/acsinfecdis.5b00025)
+as a selective inhibitor of non-replicating _M.tb_ (NR IC90 = 2.01 μM). This project is [active](https://github.com/OpenSourceTB/OSTB_Series_3) and to date [> 60 compounds](https://docs.google.com/spreadsheets/d/1z2cjYPx4elBNuZOQjKd0Gn4aTQMz_W58dztc1uYSpZg/edit#gid=0) have been evaluated for activity against non-replicating M.tb, in a pursuit to develop a new drug for [latent tuberculosis](https://www.who.int/tb/areas-of-work/preventive-care/ltbi_faqs/en/). 
+
+_Contributions to this project are welcomed._
 
 ### Licences
 
