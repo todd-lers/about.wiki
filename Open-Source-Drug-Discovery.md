@@ -12,8 +12,11 @@ Early work was described in an [online ELN](http://malaria.ourexperiment.org/), 
 
 Mat founded the **Open Source Malaria (OSM) Consortium** ([Github](https://github.com/OpenSourceMalaria), [Landing Page](http://opensourcemalaria.org/#))
 
-
 (A brief note on the Pied Piper role. Open source projects benefit from a coordinator, to guide, assimilate, reach out. This is often referred to as a [Pied Piper](https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin) role, but a _much_ better analogy is the [James Murray](https://en.wikipedia.org/wiki/James_Murray_(lexicographer)) role.)
+
+## Open Source Tuberculosis
+Mat founded the [Open Source Tuberculosis (OSTB) Consortium ](https://github.com/OpenSourceTB/OSTB_General_Start_Here). 
+![](https://github.com/todd-lers/about/blob/master/OSTB%20Summary.png)
 
 ### Licences
 
