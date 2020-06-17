@@ -12,7 +12,7 @@
 ### Publications
 [[Publications List]]
 
-<details>
+<details open>
   <summary>Jump to year...</summary>
 
 [2020](https://github.com/todd-lers/about/wiki/Publications-List#2020)  
@@ -39,7 +39,7 @@
 [1999](https://github.com/todd-lers/about/wiki/Publications-List#1999)  
 [1997](https://github.com/todd-lers/about/wiki/Publications-List#1997)  
 
-</details>
+</details open>
 
 ### News
 
